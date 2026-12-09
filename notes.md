@@ -1,29 +1,26 @@
-**Study Group Notes**
+#### **Study Group Notes - Updated by Main User**
+
+#### 
+
+##### &#x20;Mathematics
+
+* ###### &#x20;Important formulas
+* ###### &#x20;Key concepts
+* ###### &#x20;Practice problems
 
 
 
-Mathematics
+##### &#x20;Physics
 
-* Important formulas
-* Key concepts
-* Practice problems
-* Algebra formulas
-* Trigonometry identities
-* Important exam questions
+* ###### &#x20;Important laws
+* ###### &#x20;Key concepts
+* ###### &#x20;Important derivations
 
 
 
-Physics
+##### &#x20;Computer Science
 
-* Important laws
-* Key concepts
-* Important derivations
-
-
-
-Computer Science
-
-* Programming concepts
-* Important definitions
-* Practice questions
+* ###### Programming concepts
+* ###### Important definitions
+* ###### Practice questions
 
