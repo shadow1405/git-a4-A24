@@ -29,4 +29,4 @@ Computer Science
 
 - These notes cover Mathematics, Physics and Computer Science.
 - Important concepts and exam topics are included.
-- These notes will help students prepare for mid-semester examinations.S
+- These notes will help students prepare for mid-semester examinations.
