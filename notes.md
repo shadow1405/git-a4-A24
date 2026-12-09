@@ -1,4 +1,4 @@
-**Study Group Notes**
+**Study Group Notes - Updated by teammate**
 
 
 
