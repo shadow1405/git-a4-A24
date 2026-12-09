@@ -1,12 +1,15 @@
- **Study Group Notes**
+**Study Group Notes**
 
- 
+
 
 Mathematics
 
 * Important formulas
 * Key concepts
 * Practice problems
+* Algebra formulas
+* Trigonometry identities
+* Important exam questions
 
 
 
